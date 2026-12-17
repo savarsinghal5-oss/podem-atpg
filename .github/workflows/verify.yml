@@ -1,0 +1,17 @@
+name: Verify ATPG
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Check Python results and adder truth tables
+        run: python3 -m unittest -v
+      - name: Install Icarus Verilog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+      - name: Replay generated full-adder patterns in Verilog
+        run: python3 replay_verilog.py
