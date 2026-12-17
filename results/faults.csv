@@ -1,0 +1,133 @@
+circuit,site,stuck_at,status,input_order,vector,observed_outputs,detecting_vectors,vectors_examined
+adder4.bench,a0,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100010001,s0,256,512
+adder4.bench,a0,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000010001,s0,256,512
+adder4.bench,a1,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,110011000,s1,256,512
+adder4.bench,a1,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100011000,s1,256,512
+adder4.bench,a2,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,011001100,s2,256,512
+adder4.bench,a2,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,010001100,s2,256,512
+adder4.bench,a3,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001100110,s3,256,512
+adder4.bench,a3,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001000110,s3,256,512
+adder4.bench,b0,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100010001,s0,256,512
+adder4.bench,b0,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100000001,s0,256,512
+adder4.bench,b1,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,110011000,s1,256,512
+adder4.bench,b1,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,110010000,s1,256,512
+adder4.bench,b2,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,011001100,s2,256,512
+adder4.bench,b2,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,011001000,s2,256,512
+adder4.bench,b3,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001100110,s3,256,512
+adder4.bench,b3,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001100100,s3,256,512
+adder4.bench,cin,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100000001,s0 s1,256,512
+adder4.bench,cin,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100000000,s0 s1,256,512
+adder4.bench,g0,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000010001,s0,384,512
+adder4.bench,g0,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100010001,s0,128,512
+adder4.bench,g1,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100011000,s1,384,512
+adder4.bench,g1,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,110011000,s1,128,512
+adder4.bench,g2,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,010001100,s2,384,512
+adder4.bench,g2,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,011001100,s2,128,512
+adder4.bench,g3,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001000110,s3,384,512
+adder4.bench,g3,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001100110,s3,128,512
+adder4.bench,p0,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000001,s0 s1,256,512
+adder4.bench,p0,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100000001,s0 s1,128,512
+adder4.bench,q0,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000001,s0 s1,256,512
+adder4.bench,q0,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000010001,s0 s1,128,512
+adder4.bench,p1,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100010000,s1 s2,256,512
+adder4.bench,p1,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,110010000,s1 s2,128,512
+adder4.bench,q1,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100010000,s1 s2,256,512
+adder4.bench,q1,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100011000,s1 s2,128,512
+adder4.bench,p2,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,010001000,s2 s3,256,512
+adder4.bench,p2,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,011001000,s2 s3,128,512
+adder4.bench,q2,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,010001000,s2 s3,256,512
+adder4.bench,q2,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,010001100,s2 s3,128,512
+adder4.bench,p3,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001000100,s3 cout,256,512
+adder4.bench,p3,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001100100,s3 cout,128,512
+adder4.bench,q3,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001000100,s3 cout,256,512
+adder4.bench,q3,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001000110,s3 cout,128,512
+adder4.bench,x0,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100000001,s0 s1,256,512
+adder4.bench,x0,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000001,s0 s1,256,512
+adder4.bench,x1,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,110010000,s1 s2,256,512
+adder4.bench,x1,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100010000,s1 s2,256,512
+adder4.bench,x2,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,011001000,s2 s3,256,512
+adder4.bench,x2,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,010001000,s2 s3,256,512
+adder4.bench,x3,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001100100,s3 cout,256,512
+adder4.bench,x3,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001000100,s3 cout,256,512
+adder4.bench,t0,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000001,s0 s1,320,512
+adder4.bench,t0,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100000001,s0 s1,128,512
+adder4.bench,u0,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s0,256,512
+adder4.bench,u0,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100000000,s0,128,512
+adder4.bench,v0,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s0,256,512
+adder4.bench,v0,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000001,s0,128,512
+adder4.bench,carry1,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,110010000,s1 s2,256,512
+adder4.bench,carry1,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,010000000,s1 s2,256,512
+adder4.bench,s0,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100000000,s0,256,512
+adder4.bench,s0,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s0,256,512
+adder4.bench,t1,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100010000,s1 s2,320,512
+adder4.bench,t1,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,110010000,s1 s2,128,512
+adder4.bench,u1,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s1,256,512
+adder4.bench,u1,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,010000000,s1,128,512
+adder4.bench,v1,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s1,256,512
+adder4.bench,v1,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,100010000,s1,128,512
+adder4.bench,carry2,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,011001000,s2 s3,256,512
+adder4.bench,carry2,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001000000,s2 s3,256,512
+adder4.bench,s1,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,010000000,s1,256,512
+adder4.bench,s1,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s1,256,512
+adder4.bench,t2,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,010001000,s2 s3,320,512
+adder4.bench,t2,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,011001000,s2 s3,128,512
+adder4.bench,u2,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s2,256,512
+adder4.bench,u2,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001000000,s2,128,512
+adder4.bench,v2,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s2,256,512
+adder4.bench,v2,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,010001000,s2,128,512
+adder4.bench,carry3,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001100100,s3 cout,256,512
+adder4.bench,carry3,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000100000,s3 cout,256,512
+adder4.bench,s2,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001000000,s2,256,512
+adder4.bench,s2,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s2,256,512
+adder4.bench,t3,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,cout,320,512
+adder4.bench,t3,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001100100,s3 cout,128,512
+adder4.bench,u3,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s3,256,512
+adder4.bench,u3,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000100000,s3,128,512
+adder4.bench,v3,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s3,256,512
+adder4.bench,v3,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,001000100,s3,128,512
+adder4.bench,cout,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000100010,cout,256,512
+adder4.bench,cout,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,cout,256,512
+adder4.bench,s3,0,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000100000,s3,256,512
+adder4.bench,s3,1,detected,a0 a1 a2 a3 b0 b1 b2 b3 cin,000000000,s3,256,512
+full_adder.bench,a,0,detected,a b cin,111,sum,4,8
+full_adder.bench,a,1,detected,a b cin,011,sum,4,8
+full_adder.bench,b,0,detected,a b cin,111,sum,4,8
+full_adder.bench,b,1,detected,a b cin,101,sum,4,8
+full_adder.bench,cin,0,detected,a b cin,101,sum cout,4,8
+full_adder.bench,cin,1,detected,a b cin,100,sum cout,4,8
+full_adder.bench,g,0,detected,a b cin,011,sum,6,8
+full_adder.bench,g,1,detected,a b cin,111,sum,2,8
+full_adder.bench,p,0,detected,a b cin,001,sum cout,4,8
+full_adder.bench,p,1,detected,a b cin,101,sum cout,2,8
+full_adder.bench,q,0,detected,a b cin,001,sum cout,4,8
+full_adder.bench,q,1,detected,a b cin,011,sum cout,2,8
+full_adder.bench,x,0,detected,a b cin,101,sum cout,4,8
+full_adder.bench,x,1,detected,a b cin,001,sum cout,4,8
+full_adder.bench,t,0,detected,a b cin,000,cout,5,8
+full_adder.bench,t,1,detected,a b cin,101,sum cout,2,8
+full_adder.bench,u,0,detected,a b cin,000,sum,4,8
+full_adder.bench,u,1,detected,a b cin,100,sum,2,8
+full_adder.bench,v,0,detected,a b cin,000,sum,4,8
+full_adder.bench,v,1,detected,a b cin,001,sum,2,8
+full_adder.bench,cout,0,detected,a b cin,110,cout,4,8
+full_adder.bench,cout,1,detected,a b cin,000,cout,4,8
+full_adder.bench,sum,0,detected,a b cin,100,sum,4,8
+full_adder.bench,sum,1,detected,a b cin,000,sum,4,8
+redundant.bench,a,0,detected,a b,11,y,2,4
+redundant.bench,a,1,detected,a b,01,y,2,4
+redundant.bench,b,0,untestable,a b,,,0,4
+redundant.bench,b,1,untestable,a b,,,0,4
+redundant.bench,both,0,untestable,a b,,,0,4
+redundant.bench,both,1,detected,a b,00,y,2,4
+redundant.bench,y,0,detected,a b,10,y,2,4
+redundant.bench,y,1,detected,a b,00,y,2,4
+two_gate.bench,a,0,detected,a b c,110,y,1,8
+two_gate.bench,a,1,detected,a b c,010,y,1,8
+two_gate.bench,b,0,detected,a b c,110,y,1,8
+two_gate.bench,b,1,detected,a b c,100,y,1,8
+two_gate.bench,c,0,detected,a b c,001,y,3,8
+two_gate.bench,c,1,detected,a b c,000,y,3,8
+two_gate.bench,n1,0,detected,a b c,110,y,1,8
+two_gate.bench,n1,1,detected,a b c,000,y,3,8
+two_gate.bench,y,0,detected,a b c,110,y,5,8
+two_gate.bench,y,1,detected,a b c,000,y,3,8

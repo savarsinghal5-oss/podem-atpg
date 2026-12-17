@@ -1,0 +1,16 @@
+# One-bit full adder made of nine NAND gates.
+INPUT(a)
+INPUT(b)
+INPUT(cin)
+OUTPUT(sum)
+OUTPUT(cout)
+
+g = NAND(a, b)
+p = NAND(a, g)
+q = NAND(b, g)
+x = NAND(p, q)
+t = NAND(x, cin)
+u = NAND(x, t)
+v = NAND(cin, t)
+sum = NAND(u, v)
+cout = NAND(g, t)

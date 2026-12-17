@@ -1,0 +1,6 @@
+# Absorption: y = a OR (a AND b) = a.
+INPUT(a)
+INPUT(b)
+OUTPUT(y)
+both = AND(a, b)
+y = OR(a, both)
